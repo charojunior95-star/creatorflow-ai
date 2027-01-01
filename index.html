@@ -1,45 +1,315 @@
 
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#10111b">
-  <title>CreatorFlow AI</title>
+  <meta name="theme-color" content="#0b0b12">
+  <title>CreatorFlow AI — Content Studio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Inter, Arial, sans-serif;
+      background: #0b0b12;
+      color: #f5f5fa;
+      min-height: 100vh;
+    }
+
+    header {
+      height: 75px;
+      padding: 0 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #242432;
+      background: #10101a;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: #9b7cff;
+    }
+
+    .header-tag {
+      font-size: 12px;
+      color: #b6a4ff;
+      background: #211b36;
+      padding: 9px 14px;
+      border-radius: 20px;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: auto;
+      padding: 75px 22px;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .eyebrow {
+      color: #ad96ff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(34px, 6vw, 55px);
+      line-height: 1.15;
+      letter-spacing: -2px;
+      margin-bottom: 18px;
+    }
+
+    h1 span {
+      color: #a58aff;
+    }
+
+    .hero p {
+      color: #9695a8;
+      font-size: 16px;
+      line-height: 1.7;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .studio {
+      max-width: 720px;
+      margin: auto;
+      padding: 32px;
+      background: #141420;
+      border: 1px solid #2b2940;
+      border-radius: 20px;
+      box-shadow: 0 20px 70px #00000040;
+    }
+
+    .studio h2 {
+      font-size: 21px;
+      margin-bottom: 10px;
+    }
+
+    .description {
+      color: #9695a8;
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 11px;
+    }
+
+    input, select {
+      width: 100%;
+      background: #0d0d17;
+      color: white;
+      border: 1px solid #343248;
+      padding: 16px;
+      border-radius: 10px;
+      font-size: 15px;
+      outline: none;
+      margin-bottom: 22px;
+    }
+
+    input:focus, select:focus {
+      border-color: #a58aff;
+    }
+
+    button {
+      width: 100%;
+      border: none;
+      border-radius: 10px;
+      padding: 17px;
+      background: linear-gradient(135deg, #9270ff, #7049dc);
+      color: white;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:active {
+      transform: scale(0.98);
+    }
+
+    .results {
+      margin-top: 28px;
+      padding: 22px;
+      background: #0d0d17;
+      border: 1px solid #29283a;
+      border-radius: 12px;
+      min-height: 100px;
+    }
+
+    .results h3 {
+      font-size: 16px;
+      margin-bottom: 12px;
+    }
+
+    .results p {
+      color: #9695a8;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .idea {
+      padding: 14px 0;
+      border-bottom: 1px solid #29283a;
+      color: #e8e5f5;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .idea:last-child {
+      border-bottom: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      border-top: 1px solid #242432;
+      color: #77768a;
+      font-size: 13px;
+      line-height: 2;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 0 20px;
+      }
+
+      main {
+        padding: 55px 16px;
+      }
+
+      .studio {
+        padding: 23px 18px;
+      }
+
+      .header-tag {
+        font-size: 10px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
   <header>
-    <h1>🚀 CreatorFlow AI</h1>
-    <p>Your AI-powered content creation studio.</p>
+    <div class="logo">CreatorFlow <span>AI.</span></div>
+    <div class="header-tag">AI CONTENT STUDIO</div>
   </header>
 
   <main>
-    <section>
-      <h2>Generate video ideas</h2>
-      <p>Turn your creativity into engaging short-form videos.</p>
 
-      <label for="niche">Choose your content niche</label>
+    <section class="hero">
+      <div class="eyebrow">YOUR CREATIVE POWERHOUSE</div>
+
+      <h1>
+        Create smarter.<br>
+        <span>Grow faster.</span>
+      </h1>
+
+      <p>
+        Turn your ideas into engaging short-form videos.
+        Your creative journey starts here.
+      </p>
+    </section>
+
+    <section class="studio">
+
+      <h2>✨ AI Idea Generator</h2>
+
+      <p class="description">
+        Discover engaging video concepts for TikTok,
+        Instagram Reels and YouTube Shorts.
+      </p>
+
+      <label for="niche">What is your content niche?</label>
+
       <input
         type="text"
         id="niche"
-        placeholder="e.g. NFL, motivation, storytelling..."
+        placeholder="e.g. NFL, storytelling, motivation..."
       >
 
+      <label for="platform">Choose your platform</label>
+
+      <select id="platform">
+        <option value="TikTok">TikTok</option>
+        <option value="Instagram Reels">Instagram Reels</option>
+        <option value="YouTube Shorts">YouTube Shorts</option>
+        <option value="All platforms">All platforms</option>
+      </select>
+
       <button id="generateBtn">
-        Generate ideas
+        ✨ Generate Video Ideas
       </button>
 
-      <div id="results">
-        <p>Your video ideas will appear here.</p>
+      <div class="results" id="results">
+        <h3>Your creative space</h3>
+        <p>
+          Your video ideas will appear here.
+          Enter your niche to get started.
+        </p>
       </div>
+
     </section>
+
   </main>
 
   <footer>
-    <p>CreatorFlow AI © 2026</p>
-    <p>Created by charojunior95-star</p>
+    <p>CreatorFlow AI © 2027</p>
+    <p>Built with creativity by charojunior95-star.</p>
   </footer>
+
+  <script>
+    const button = document.getElementById("generateBtn");
+    const nicheInput = document.getElementById("niche");
+    const results = document.getElementById("results");
+
+    button.addEventListener("click", function () {
+      const niche = nicheInput.value.trim();
+      const platform = document.getElementById("platform").value;
+
+      if (!niche) {
+        results.innerHTML = `
+          <h3>⚠️ Missing information</h3>
+          <p>Please enter your content niche first.</p>
+        `;
+        return;
+      }
+
+      results.innerHTML = `
+        <h3>🚀 Your project is ready</h3>
+        <p>
+          Niche: <strong>${niche.replace(/[&<>"']/g, "")}</strong><br>
+          Platform: <strong>${platform}</strong>
+        </p>
+        <p style="margin-top:15px">
+          Your AI idea generation engine will be
+          connected in the next development stage.
+        </p>
+      `;
+    });
+  </script>
 
 </body>
 </html>
